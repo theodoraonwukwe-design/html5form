@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> - Theodora Onwukwe</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Web Development Profile</h1>
+        <p>Learning and growing in Web Development every day!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <article>
+                <p><strong>Name:</strong>   Theodora Onwukwe</p>
+                <p><strong>Hobby:</strong> Coding and Listening to Music</p>
+                <p><strong>Favorite Music:</strong> Afrobeats and hiphop</p>
+                <p><strong>Why i am in Web Development:</strong> 
+                    I enjoy creating interactive, accessible experiences on the web and connecting design with functionality.
+                </p>
+            </article>
+
+            <aside>
+                <h3>Fun Fact</h3>
+                <p><mark>My goal is to build useful and delightful user interfaces that are inclusive for everyone.</mark></p>
+            </aside>
+        </section>
+
+        <section>
+            <h2>Media Gallery</h2>
+            <figure>
+            <img src="images/" width="300px" height="300px"/>
+                <figcaption>This is me, passionate about coding and technology!</figcaption>
+            </figure>
+
+            <video width="400" controls>
+                <source src>
+                Your browser does not support the video tag.
+            </video>
+
+            <audio controls>
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section>
+            <h2>My Favorite City</h2>
+            <p>Here’s a map of Enugu, Nigeria — a city full of creativity and tech innovation!</p>
+            <iframe 
+                src="https://www.google.com/maps?q=Enugu,+nigeria&output=embed"
+                width="600" 
+                height="400"
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </section>
+
+        <section>
+            <h2>Contact Me</h2>
+            <form>
+                <details open>
+                    <summary>Fill in your details below:</summary><br>
+
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required placeholder><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required placeholder><br><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"><br>
+
+                    <label for="gender">Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="Male"> Male
+                    <input type="radio" id="female" name="gender" value="Female"> Female
+                    <input type="radio" id="other" name="gender" value="Other"> Other<br><br>
+
+                    <label for="country">Country:</label><br>
+                    <select id="country" name="country">
+                        <option value="nigeria">Nigeria</option>
+                        <option value="united kingdom">united kingdom</option>
+                        <option value="india">india</option>
+                        <option value="south-africa">South Africa</option>
+                        <option value="canada">Canada</option>
+                    </select><br><br>
+
+                    <label for="note">Note / Message:</label><br>
+                    <textarea id="note" name="note" rows="5" cols="40" placeholder="Write your message here..."></textarea><br><br>
+
+                    <input type="submit" value="Submit">
+                </details>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>@Theodora Onwukwe 2025 Genesys Upskill</p>
+    </footer>
+</body>
+</html>
